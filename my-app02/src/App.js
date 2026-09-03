@@ -1,7 +1,7 @@
 
 import { Text, View,Image, TextInput, Button, Touchable, TouchableOpacity, Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import usuario from './assets/git_hub.jpg'
+import usuario from './assets/usuario.jpg'
 export default function App() {
   return (
     <SafeAreaView>
@@ -21,7 +21,7 @@ export default function App() {
     {/* <Pressable>
       <Text> clique aqui</Text>
     </Pressable>  */}
-      <Image source ={usuario}/>
+      {/* <Image source ={usuario}/>
       <View>
         <Text>Nome</Text>
         <TextInput placeholder='Nome ....... '/>
@@ -36,7 +36,24 @@ export default function App() {
       </View>
       <View>
         <Button title='clique aqui ' color="black"/>
+      </View> */}
+        
+      <Image source ={usuario}/>
+      <View>
+        <Text>Nome: </Text>
+        <Text> mc Love</Text>
       </View>
+      <View>
+        <Text>Email</Text>
+       <Text>mc_LOve@gmail</Text>
+      </View>
+      <View>
+         <Button title='Editar perfil ' color="blue"/>
+        <Button title='Sair ' color="red"/>
+
+      </View>
+
+
     </SafeAreaView>
    
   );
