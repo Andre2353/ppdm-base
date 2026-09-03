@@ -1,27 +1,30 @@
 
-import { Text, View,Image, TextInput, Button, Touchable, TouchableOpacity, Pressable } from 'react-native';
+import { Text, View, Image, TextInput, Button, Touchable, TouchableOpacity, Pressable, ScrollView } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import usuario from './assets/usuario.jpg'
+import { styles } from './style';
 export default function App() {
   return (
     <SafeAreaView>
-      
-    {/* <Text>Email:</Text>
+      <ScrollView>
+        {/* exemplo 01 */}
+        {/* <Text>Email:</Text>
     <TextInput placeholder='Digite aqui'/>
     {/* é um input para vc colocar oq quiser  */}
-    {/* <TextInput placeholder='Digite sua senha' secureTextEntry={true}/> */}
-    {/* é um BulTão que esta vermelho vc tem importar ele não é trãoo indicado*/}
-    {/* <Button title='clique aqui' color="red"/> */}
-    {/* TouchableOpacity é um botão sem bordas oq facilita na estilização */}
-    {/* muito mais ultilizado  */}
-    {/* <TouchableOpacity>
+        {/* <TextInput placeholder='Digite sua senha' secureTextEntry={true}/> */}
+        {/* é um BulTão que esta vermelho vc tem importar ele não é trãoo indicado*/}
+        {/* <Button title='clique aqui' color="red"/> */}
+        {/* TouchableOpacity é um botão sem bordas oq facilita na estilização */}
+        {/* muito mais ultilizado  */}
+        {/* <TouchableOpacity>
       <Text>Clique aqui </Text>
     </TouchableOpacity> */}
-    {/* esse daqui é pelado vem sem nada pronto pra estilizar */}
-    {/* <Pressable>
+        {/* esse daqui é pelado vem sem nada pronto pra estilizar */}
+        {/* <Pressable>
       <Text> clique aqui</Text>
     </Pressable>  */}
-      {/* <Image source ={usuario}/>
+        {/* Exemplo 02 */}
+        {/* <Image source ={usuario}/>
       <View>
         <Text>Nome</Text>
         <TextInput placeholder='Nome ....... '/>
@@ -37,8 +40,8 @@ export default function App() {
       <View>
         <Button title='clique aqui ' color="black"/>
       </View> */}
-        
-      <Image source ={usuario}/>
+        {/* Exemplo 03 */}
+        {/* <Image source ={usuario}/>
       <View>
         <Text>Nome: </Text>
         <Text> mc Love</Text>
@@ -51,11 +54,14 @@ export default function App() {
          <Button title='Editar perfil ' color="blue"/>
         <Button title='Sair ' color="red"/>
 
-      </View>
+      </View> */}
+        {/*  */}
+        <Text style={styles.paragrafo}> Isso é um paragrafo </Text>
 
+      </ScrollView>
 
     </SafeAreaView>
-   
+
   );
 }
 
