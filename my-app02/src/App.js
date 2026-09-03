@@ -1,15 +1,42 @@
 
-import { Text, View,Image } from 'react-native';
+import { Text, View,Image, TextInput, Button, Touchable, TouchableOpacity, Pressable } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import canudos from './assets/canudos.jpg'
+import usuario from './assets/git_hub.jpg'
 export default function App() {
   return (
     <SafeAreaView>
+      
+    {/* <Text>Email:</Text>
+    <TextInput placeholder='Digite aqui'/>
+    {/* é um input para vc colocar oq quiser  */}
+    {/* <TextInput placeholder='Digite sua senha' secureTextEntry={true}/> */}
+    {/* é um BulTão que esta vermelho vc tem importar ele não é trãoo indicado*/}
+    {/* <Button title='clique aqui' color="red"/> */}
+    {/* TouchableOpacity é um botão sem bordas oq facilita na estilização */}
+    {/* muito mais ultilizado  */}
+    {/* <TouchableOpacity>
+      <Text>Clique aqui </Text>
+    </TouchableOpacity> */}
+    {/* esse daqui é pelado vem sem nada pronto pra estilizar */}
+    {/* <Pressable>
+      <Text> clique aqui</Text>
+    </Pressable>  */}
+      <Image source ={usuario}/>
       <View>
-        <Image source ={canudos}/>
-    <Text>getulinho</Text>
-    <Text>getulinho foi o 17 presedente brasileiro onde criou muitos diretos e tambem era meio facista </Text>
-   </View>
+        <Text>Nome</Text>
+        <TextInput placeholder='Nome ....... '/>
+      </View>
+      <View>
+        <Text>Email</Text>
+        <TextInput placeholder='Email ........'/>
+      </View>
+      <View>
+        <Text> Senha</Text>
+        <TextInput placeholder ='Senha ......' secureTextEntry ={true}/>
+      </View>
+      <View>
+        <Button title='clique aqui ' color="black"/>
+      </View>
     </SafeAreaView>
    
   );
